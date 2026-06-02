@@ -1,0 +1,36 @@
+﻿  mySystemApp.cpp
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp.h(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (950). Save the file in Unicode format to prevent data loss
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\inc\GL\gl.h(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (950). Save the file in Unicode format to prevent data loss
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\inc\GL\gl.h(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (950). Save the file in Unicode format to prevent data loss
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\primitives\vector3d.h(24,61): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystem_GraphSystem.h(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (950). Save the file in Unicode format to prevent data loss
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\graph_basics.h(25,17): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystem_2048.h(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (950). Save the file in Unicode format to prevent data loss
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp.cpp(74,39): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp.cpp(77,30): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  mySystemApp_HandleEvents.cpp
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp_HandleEvents.cpp(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (950). Save the file in Unicode format to prevent data loss
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp.h(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (950). Save the file in Unicode format to prevent data loss
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\inc\GL\gl.h(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (950). Save the file in Unicode format to prevent data loss
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\inc\GL\gl.h(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (950). Save the file in Unicode format to prevent data loss
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystem_GraphSystem.h(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (950). Save the file in Unicode format to prevent data loss
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\graph_basics.h(25,17): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystem_2048.h(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (950). Save the file in Unicode format to prevent data loss
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp_HandleEvents.cpp(75,9): warning C4101: 'numSamples': unreferenced local variable
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp_HandleEvents.cpp(74,12): warning C4101: 'area': unreferenced local variable
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp_HandleEvents.cpp(102,9): warning C4101: 'numSamples': unreferenced local variable
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp_HandleEvents.cpp(101,12): warning C4101: 'area': unreferenced local variable
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp_HandleEvents.cpp(120,9): warning C4101: 'numSamples': unreferenced local variable
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp_HandleEvents.cpp(119,12): warning C4101: 'area': unreferenced local variable
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp_HandleEvents.cpp(208,44): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp_HandleEvents.cpp(214,31): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp_HandleEvents.cpp(219,45): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp_HandleEvents.cpp(226,31): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\00_StudentWork\00_SimpleInteractiveSystem\mySystemApp_HandleEvents.cpp(231,45): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(1363,5): warning MSB8012: TargetPath(C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\Release\SelfMotivatedSystem.exe) does not match the Linker's OutputFile property value (C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\bin\Release\SelfMotivatedSystem.exe). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Link.OutputFile).
+  Generating code
+  4 of 718 functions ( 0.6%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    1 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  asm.vcxproj -> C:\Users\huang\Desktop\HW3\OOP_HW03_202602_Template_NET2019\Release\SelfMotivatedSystem.exe
